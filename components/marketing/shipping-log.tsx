@@ -29,7 +29,7 @@ export function ShippingLog({ tools }: { tools: ToolCardData[] }) {
               className={cn(
                 "absolute left-[9px] top-[30px] z-10 size-3 -translate-x-1/2 rounded-full",
                 newest
-                  ? "bg-accent shadow-[0_0_12px_2px_rgba(200,242,79,0.6)]"
+                  ? "bg-accent shadow-[0_0_12px_2px_rgb(var(--accent-rgb)/0.6)]"
                   : "border-2 border-line-strong bg-elevated",
               )}
             />

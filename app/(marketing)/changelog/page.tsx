@@ -26,7 +26,7 @@ export default async function ChangelogPage() {
     <>
       <SparkBackground />
       <div className="mx-auto w-full max-w-[1120px] px-5 py-16 lg:px-8">
-      <span className="text-eyebrow inline-flex items-center gap-2 rounded-pill border border-[color:rgba(200,242,79,0.28)] bg-accent-quiet px-3 py-1.5 text-accent">
+      <span className="text-eyebrow inline-flex items-center gap-2 rounded-pill border border-[color:rgb(var(--accent-rgb)/0.28)] bg-accent-quiet px-3 py-1.5 text-accent">
         <Package aria-hidden className="size-3.5" strokeWidth={2} />
         The shipping log
       </span>

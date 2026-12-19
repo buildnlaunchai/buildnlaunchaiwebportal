@@ -117,7 +117,7 @@ export function ToolCard({
             className={cn(
               "flex size-[38px] items-center justify-center rounded-[10px] border transition-colors duration-micro ease-default",
               "border-line bg-elevated text-text-muted",
-              "group-hover:border-[color:rgba(200,242,79,0.4)] group-hover:bg-accent-quiet group-hover:text-accent",
+              "group-hover:border-[color:rgb(var(--accent-rgb)/0.4)] group-hover:bg-accent-quiet group-hover:text-accent",
             )}
           >
             <ToolIcon name={tool.icon} className="size-[19px]" />

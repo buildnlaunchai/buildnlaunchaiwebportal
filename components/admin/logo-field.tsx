@@ -66,7 +66,7 @@ export function LogoField({ logoUrl }: { logoUrl: string | null }) {
         <div className="flex h-20 min-w-20 items-center justify-center rounded-lg border border-line bg-[var(--sunken)] px-6 [border-top-color:var(--line-strong)]">
           <span
             aria-hidden
-            className="flex items-center text-accent [filter:drop-shadow(0_0_10px_rgba(200,242,79,0.4))]"
+            className="flex items-center text-accent [filter:drop-shadow(0_0_10px_rgb(var(--accent-rgb)/0.4))]"
           >
             {logoUrl ? (
               // eslint-disable-next-line @next/next/no-img-element -- arbitrary-aspect admin logo

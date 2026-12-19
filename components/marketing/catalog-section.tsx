@@ -54,7 +54,7 @@ export function CatalogSection({
       {/* top row: headline + filters (left) · featured hero (right) */}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.68fr)] lg:items-stretch">
         <div className="flex flex-col">
-          <span className="text-eyebrow inline-flex items-center gap-2 self-start rounded-pill border border-[color:rgba(200,242,79,0.22)] bg-accent-quiet px-3 py-1.5 text-accent">
+          <span className="text-eyebrow inline-flex items-center gap-2 self-start rounded-pill border border-[color:rgb(var(--accent-rgb)/0.22)] bg-accent-quiet px-3 py-1.5 text-accent">
             <Sparkles aria-hidden className="size-3.5" strokeWidth={2} />
             AI Tool Catalog
           </span>
@@ -84,7 +84,7 @@ export function CatalogSection({
                   className={cn(
                     "inline-flex items-center gap-2 rounded-pill border px-4 py-2 text-label transition-colors duration-micro ease-default",
                     on
-                      ? "border-[color:rgba(200,242,79,0.45)] bg-accent-quiet text-accent"
+                      ? "border-[color:rgb(var(--accent-rgb)/0.45)] bg-accent-quiet text-accent"
                       : "border-transparent text-text-muted hover:text-text",
                   )}
                 >

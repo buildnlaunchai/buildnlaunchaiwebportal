@@ -86,7 +86,7 @@ export default async function PricingPage() {
       <div className="mx-auto w-full max-w-[1200px] px-5 py-16 lg:px-8">
         {/* Hero */}
         <section className="mx-auto max-w-[52ch] text-center">
-          <span className="text-eyebrow inline-flex items-center gap-2 rounded-pill border border-[color:rgba(200,242,79,0.28)] bg-accent-quiet px-3 py-1.5 text-accent">
+          <span className="text-eyebrow inline-flex items-center gap-2 rounded-pill border border-[color:rgb(var(--accent-rgb)/0.28)] bg-accent-quiet px-3 py-1.5 text-accent">
             <Package aria-hidden className="size-3.5" strokeWidth={2} />
             Membership
           </span>
@@ -103,10 +103,10 @@ export default async function PricingPage() {
 
         {/* Pricing card */}
         <section className="mt-14 flex justify-center">
-          <div className="relative w-full max-w-md rounded-[24px] border border-line-strong bg-surface p-8 shadow-float [border-top-color:rgba(200,242,79,0.3)]">
+          <div className="relative w-full max-w-md rounded-[24px] border border-line-strong bg-surface p-8 shadow-float [border-top-color:rgb(var(--accent-rgb)/0.3)]">
             <div
               aria-hidden
-              className="pointer-events-none absolute -inset-px rounded-[24px] shadow-[0_0_70px_-20px_rgba(200,242,79,0.5)]"
+              className="pointer-events-none absolute -inset-px rounded-[24px] shadow-[0_0_70px_-20px_rgb(var(--accent-rgb)/0.5)]"
             />
             <div className="relative">
               <p className="text-eyebrow text-text-faint">Full membership</p>
@@ -152,18 +152,18 @@ export default async function PricingPage() {
 
         {/* How it works */}
         <section className="py-24">
-          <div className="rounded-[24px] border border-line bg-surface/25 p-6 sm:p-10 [border-top-color:rgba(200,242,79,0.14)]">
+          <div className="rounded-[24px] border border-line bg-surface/25 p-6 sm:p-10 [border-top-color:rgb(var(--accent-rgb)/0.14)]">
             <p className="text-eyebrow text-accent">How it works</p>
             <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
               {STEPS.map(({ icon: Icon, title, body }, i) => (
                 <div key={title} className="relative flex flex-col items-start">
-                  <span className="text-body-strong flex size-9 items-center justify-center rounded-pill border border-[color:rgba(200,242,79,0.5)] bg-canvas font-semibold text-accent shadow-[0_0_16px_-2px_rgba(200,242,79,0.55)]">
+                  <span className="text-body-strong flex size-9 items-center justify-center rounded-pill border border-[color:rgb(var(--accent-rgb)/0.5)] bg-canvas font-semibold text-accent shadow-[0_0_16px_-2px_rgb(var(--accent-rgb)/0.55)]">
                     {i + 1}
                   </span>
-                  <div className="relative mt-4 flex size-[88px] items-center justify-center rounded-[18px] border border-line bg-surface/50 shadow-[inset_0_0_36px_-12px_rgba(200,242,79,0.4)] [border-top-color:rgba(200,242,79,0.2)]">
+                  <div className="relative mt-4 flex size-[88px] items-center justify-center rounded-[18px] border border-line bg-surface/50 shadow-[inset_0_0_36px_-12px_rgb(var(--accent-rgb)/0.4)] [border-top-color:rgb(var(--accent-rgb)/0.2)]">
                     <Icon
                       aria-hidden
-                      className="size-9 text-accent [filter:drop-shadow(0_0_10px_rgba(200,242,79,0.6))]"
+                      className="size-9 text-accent [filter:drop-shadow(0_0_10px_rgb(var(--accent-rgb)/0.6))]"
                       strokeWidth={1.4}
                     />
                   </div>
@@ -205,7 +205,7 @@ export default async function PricingPage() {
             {FAQ.map(({ q, a }) => (
               <details
                 key={q}
-                className="group rounded-[16px] border border-line bg-surface/40 px-5 py-4 [border-top-color:rgba(200,242,79,0.12)]"
+                className="group rounded-[16px] border border-line bg-surface/40 px-5 py-4 [border-top-color:rgb(var(--accent-rgb)/0.12)]"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-body-strong text-text marker:content-['']">
                   {q}
