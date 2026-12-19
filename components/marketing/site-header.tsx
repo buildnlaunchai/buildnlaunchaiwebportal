@@ -31,7 +31,7 @@ export function SiteHeader({ logoUrl }: { logoUrl: string | null }) {
         <Link
           href="/"
           aria-label="Build & Launch — home"
-          className="flex h-10 shrink-0 items-center px-1.5 text-accent [filter:drop-shadow(0_0_8px_rgba(200,242,79,0.45))]"
+          className="flex h-10 shrink-0 items-center px-1.5 text-accent [filter:drop-shadow(0_0_8px_rgb(var(--accent-rgb)/0.45))]"
         >
           {logoUrl ? (
             // eslint-disable-next-line @next/next/no-img-element -- arbitrary-aspect admin logo

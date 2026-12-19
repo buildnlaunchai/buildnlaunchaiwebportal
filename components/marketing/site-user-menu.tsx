@@ -90,12 +90,12 @@ export function SiteUserMenu() {
     <img
       src={user.avatarUrl}
       alt=""
-      className="size-8 rounded-pill object-cover shadow-[0_0_0_2px_rgba(200,242,79,0.4)]"
+      className="size-8 rounded-pill object-cover shadow-[0_0_0_2px_rgb(var(--accent-rgb)/0.4)]"
     />
   ) : (
     <span
       aria-hidden
-      className="flex size-8 items-center justify-center rounded-pill bg-gradient-to-br from-accent-hover to-accent text-small font-semibold text-accent-text shadow-[0_0_0_2px_rgba(200,242,79,0.4)]"
+      className="flex size-8 items-center justify-center rounded-pill bg-gradient-to-br from-accent-hover to-accent text-small font-semibold text-accent-text shadow-[0_0_0_2px_rgb(var(--accent-rgb)/0.4)]"
     >
       {initial}
     </span>

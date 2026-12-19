@@ -139,7 +139,7 @@ export function AppShell({
           <Link
             href="/"
             aria-label="Build & Launch — home"
-            className="flex shrink-0 items-center justify-center text-accent transition-opacity duration-micro ease-default hover:opacity-80 [filter:drop-shadow(0_0_9px_rgba(200,242,79,0.5))]"
+            className="flex shrink-0 items-center justify-center text-accent transition-opacity duration-micro ease-default hover:opacity-80 [filter:drop-shadow(0_0_9px_rgb(var(--accent-rgb)/0.5))]"
           >
             {logoUrl ? (
               // eslint-disable-next-line @next/next/no-img-element -- arbitrary-aspect admin logo
@@ -185,14 +185,14 @@ export function AppShell({
                     {active && (
                       <span
                         aria-hidden
-                        className="absolute left-[-14px] top-1/2 hidden h-[22px] w-[3px] -translate-y-1/2 rounded-pill bg-accent shadow-[0_0_10px_0_rgba(200,242,79,0.9)] lg:block"
+                        className="absolute left-[-14px] top-1/2 hidden h-[22px] w-[3px] -translate-y-1/2 rounded-pill bg-accent shadow-[0_0_10px_0_rgb(var(--accent-rgb)/0.9)] lg:block"
                       />
                     )}
                     <span
                       className={cn(
                         "flex size-[30px] shrink-0 items-center justify-center rounded-[8px] border transition-colors duration-micro ease-default",
                         active
-                          ? "border-[color:rgba(200,242,79,0.4)] bg-accent-quiet text-illuminate"
+                          ? "border-[color:rgb(var(--accent-rgb)/0.4)] bg-accent-quiet text-illuminate"
                           : "border-line bg-surface text-text-faint group-hover:text-text-muted",
                       )}
                     >
@@ -211,7 +211,7 @@ export function AppShell({
           <div className="relative z-10 mx-[14px] mb-[14px] hidden items-center gap-2.5 rounded-[11px] border border-line bg-[var(--glass)] p-[11px] [border-top-color:var(--glass-top)] lg:flex">
             <span
               aria-hidden
-              className="size-2 shrink-0 rounded-pill bg-illuminate shadow-[0_0_8px_0_rgba(200,242,79,0.9)]"
+              className="size-2 shrink-0 rounded-pill bg-illuminate shadow-[0_0_8px_0_rgb(var(--accent-rgb)/0.9)]"
             />
             <div className="min-w-0">
               <div className="truncate text-[12.5px] font-semibold text-text">
@@ -298,7 +298,7 @@ export function AppShell({
               {active && (
                 <span
                   aria-hidden
-                  className="absolute inset-x-0 top-0 mx-auto h-[3px] w-8 rounded-pill bg-accent shadow-[0_0_10px_0_rgba(200,242,79,0.9)]"
+                  className="absolute inset-x-0 top-0 mx-auto h-[3px] w-8 rounded-pill bg-accent shadow-[0_0_10px_0_rgb(var(--accent-rgb)/0.9)]"
                 />
               )}
               <Icon aria-hidden className="size-5" strokeWidth={1.6} />

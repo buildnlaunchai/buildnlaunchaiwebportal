@@ -55,7 +55,7 @@ export function CatalogHero({
       <div className="absolute inset-0 bg-[linear-gradient(100deg,var(--canvas)_0%,var(--canvas)_30%,rgba(11,36,29,0.72)_46%,rgba(11,36,29,0.12)_66%,transparent_80%)]" />
 
       <div className="relative z-10 flex flex-1 flex-col p-7 lg:max-w-[62%]">
-        <span className="text-eyebrow inline-flex items-center gap-2 self-start rounded-pill border border-[color:rgba(200,242,79,0.22)] bg-accent-quiet px-3 py-1.5 text-accent">
+        <span className="text-eyebrow inline-flex items-center gap-2 self-start rounded-pill border border-[color:rgb(var(--accent-rgb)/0.22)] bg-accent-quiet px-3 py-1.5 text-accent">
           <Sparkles aria-hidden className="size-3.5" strokeWidth={2} />
           Featured
         </span>
@@ -92,7 +92,7 @@ export function CatalogHero({
           )}
           <Link
             href={`/tools/${tool.slug}`}
-            className="ml-auto inline-flex items-center gap-2 rounded-pill bg-accent px-5 py-3 text-body-strong font-bold text-accent-text shadow-[0_10px_28px_-12px_rgba(200,242,79,0.6)] transition-transform duration-micro ease-default hover:-translate-y-0.5"
+            className="ml-auto inline-flex items-center gap-2 rounded-pill bg-accent px-5 py-3 text-body-strong font-bold text-accent-text shadow-[0_10px_28px_-12px_rgb(var(--accent-rgb)/0.6)] transition-transform duration-micro ease-default hover:-translate-y-0.5"
           >
             Open tool
             <ArrowRight aria-hidden className="size-4" strokeWidth={2} />

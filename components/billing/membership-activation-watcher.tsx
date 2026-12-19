@@ -74,7 +74,7 @@ export function MembershipActivationWatcher() {
   if (!waiting) return null;
 
   return (
-    <div className="mb-5 flex items-center gap-3 rounded-lg border border-[color:rgba(200,242,79,0.3)] bg-accent-quiet px-4 py-3 text-small text-text">
+    <div className="mb-5 flex items-center gap-3 rounded-lg border border-[color:rgb(var(--accent-rgb)/0.3)] bg-accent-quiet px-4 py-3 text-small text-text">
       <Loader2 aria-hidden className="size-4 shrink-0 animate-spin text-accent" />
       <span>
         <span className="font-medium">Activating your membership…</span> this

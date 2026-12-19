@@ -96,15 +96,15 @@ function HeroVisual() {
     <div aria-hidden className="relative mx-auto aspect-square w-full max-w-[440px]">
       {/* orbit rings */}
       <svg viewBox="0 0 440 440" className="absolute inset-0 size-full" fill="none">
-        <ellipse cx="220" cy="248" rx="206" ry="86" stroke="rgba(200,242,79,0.16)" strokeWidth="1" />
-        <ellipse cx="220" cy="248" rx="146" ry="60" stroke="rgba(200,242,79,0.1)" strokeWidth="1" />
+        <ellipse cx="220" cy="248" rx="206" ry="86" stroke="rgb(var(--accent-rgb)/0.16)" strokeWidth="1" />
+        <ellipse cx="220" cy="248" rx="146" ry="60" stroke="rgb(var(--accent-rgb)/0.1)" strokeWidth="1" />
       </svg>
 
       {/* pedestal glow */}
-      <div className="absolute bottom-[24%] left-1/2 h-24 w-72 -translate-x-1/2 rounded-[50%] bg-[radial-gradient(ellipse,rgba(200,242,79,0.4),transparent_70%)] blur-md" />
+      <div className="absolute bottom-[24%] left-1/2 h-24 w-72 -translate-x-1/2 rounded-[50%] bg-[radial-gradient(ellipse,rgb(var(--accent-rgb)/0.4),transparent_70%)] blur-md" />
 
       {/* the energy cube */}
-      <div className="absolute left-1/2 top-[42%] flex size-40 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[24px] border border-[color:rgba(200,242,79,0.6)] bg-[linear-gradient(150deg,rgba(200,242,79,0.6),rgba(120,180,55,0.3))] shadow-[0_0_80px_-4px_rgba(200,242,79,0.7),inset_0_2px_22px_-6px_rgba(255,255,255,0.65)] [transform:perspective(720px)_rotateX(14deg)_rotateY(-16deg)]">
+      <div className="absolute left-1/2 top-[42%] flex size-40 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-[24px] border border-[color:rgb(var(--accent-rgb)/0.6)] bg-[linear-gradient(150deg,rgb(var(--accent-rgb)/0.6),rgba(120,180,55,0.3))] shadow-[0_0_80px_-4px_rgb(var(--accent-rgb)/0.7),inset_0_2px_22px_-6px_rgba(255,255,255,0.65)] [transform:perspective(720px)_rotateX(14deg)_rotateY(-16deg)]">
         <Zap
           className="size-16 text-[color:#0b241d] [filter:drop-shadow(0_0_10px_rgba(255,255,255,0.6))]"
           fill="currentColor"

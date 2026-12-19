@@ -11,8 +11,8 @@ import { cn } from "@/lib/utils";
 
 /** Lime glow behind the card on hover, plus a depth shadow. */
 const HOVER_GLOW = [
-  "0 0 0 1px rgba(203,231,92,0.5)",
-  "0 0 48px 2px rgba(203,231,92,0.42)",
+  "0 0 0 1px rgb(var(--accent-rgb)/0.5)",
+  "0 0 48px 2px rgb(var(--accent-rgb)/0.42)",
   "0 26px 54px -16px rgba(0,0,0,0.72)",
 ].join(", ");
 
@@ -69,7 +69,7 @@ export function ShippingLogCard({
       className={cn(
         "flex flex-col gap-4 rounded-[16px] border p-4 sm:flex-row sm:items-start sm:gap-6 sm:p-5",
         newest
-          ? "border-[color:rgba(200,242,79,0.35)] bg-surface/50 shadow-[0_0_36px_-12px_rgba(200,242,79,0.28)]"
+          ? "border-[color:rgb(var(--accent-rgb)/0.35)] bg-surface/50 shadow-[0_0_36px_-12px_rgb(var(--accent-rgb)/0.28)]"
           : "border-line bg-surface/30",
       )}
     >
@@ -82,7 +82,7 @@ export function ShippingLogCard({
         <div className="mt-2 flex flex-wrap items-center gap-2.5">
           <h3 className="text-h3 text-[17px]">{tool.name}</h3>
           {tool.version && (
-            <span className="text-mono-chip rounded-pill border border-[color:rgba(200,242,79,0.35)] bg-accent-quiet px-2 py-0.5 text-accent">
+            <span className="text-mono-chip rounded-pill border border-[color:rgb(var(--accent-rgb)/0.35)] bg-accent-quiet px-2 py-0.5 text-accent">
               v{tool.version}
             </span>
           )}
@@ -94,7 +94,7 @@ export function ShippingLogCard({
           href={`/tools/${tool.slug}`}
           className="group/link mt-3 inline-flex items-center gap-2 text-small font-medium text-accent"
         >
-          <span className="flex size-7 items-center justify-center rounded-full border border-[color:rgba(200,242,79,0.4)] transition-colors duration-micro ease-default group-hover/link:bg-accent-quiet">
+          <span className="flex size-7 items-center justify-center rounded-full border border-[color:rgb(var(--accent-rgb)/0.4)] transition-colors duration-micro ease-default group-hover/link:bg-accent-quiet">
             <ArrowRight aria-hidden className="size-3.5" strokeWidth={2} />
           </span>
           See the tool

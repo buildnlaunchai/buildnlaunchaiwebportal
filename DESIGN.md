@@ -109,27 +109,28 @@ app so those flat green fills read as graded, not plastic.
 ```css
 :root[data-theme="dark"] {
   /* surfaces — four steps, no more. Deep forest green, a warm cast in every step. */
-  --canvas:        #08180E;   /* page background — deep forest green */
-  --surface:       #123528;   /* cards, panels, inputs */
-  --elevated:      #1A4535;   /* dropdowns, dialogs, popovers, hover states */
-  --sunken:        #050F09;   /* code blocks, output wells, terminal areas */
+  --canvas:        #081D12;   /* page background — deep forest green */
+  --surface:       #0D2A1C;   /* cards, panels, inputs */
+  --elevated:      #143724;   /* dropdowns, dialogs, popovers, hover states */
+  --sunken:        #05140C;   /* code blocks, output wells, terminal areas */
 
   /* lines — green-tinted hairlines. Cards are defined by a border, not a shadow. */
-  --line:          #274A3B;   /* default hairline */
-  --line-strong:   #3A604E;   /* hover, focus-within, active row */
+  --line:          #244635;   /* default hairline */
+  --line-strong:   #345A47;   /* hover, focus-within, active row */
 
   /* text — warm cream, faintly yellow-green */
-  --text:          #EEF4D6;   /* primary */
-  --text-muted:    #9DB8A6;   /* secondary, labels, meta */
-  --text-faint:    #6D8A79;   /* placeholders, disabled, timestamps */
+  --text:          #F1F5EC;   /* primary */
+  --text-muted:    #A9C1B3;   /* secondary, labels, meta */
+  --text-faint:    #7A9586;   /* placeholders, disabled, timestamps */
 
   /* accent — the acid LIME. Actions, links, focus rings, selected states.
      One hue, three roles: action, light (--glow), data (chart fills). Never a second
      action colour. Lime is LIGHT, so text ON accent is dark forest ink, not white. */
-  --accent:        #C8F24F;
-  --accent-hover:  #D6F96C;
-  --accent-quiet:  rgba(200, 242, 79, 0.15);   /* tinted backgrounds */
-  --accent-text:   #14371E;                     /* dark forest ink on top of --accent */
+  --accent:        #CCF84E;
+  --accent-rgb:    204 248 78;  /* channels, for rgb(var(--accent-rgb) / a) glows and borders */
+  --accent-hover:  #DAFB7A;
+  --accent-quiet:  rgba(204, 248, 78, 0.15);   /* tinted backgrounds */
+  --accent-text:   #081D12;                     /* dark forest ink on top of --accent */
 
   /* illumination — a brighter LIME companion. DATA AND LIGHT ONLY, never an action colour.
      It exists so charts and glows can read "electric" without inventing a second button hue.
@@ -138,7 +139,7 @@ app so those flat green fills read as graded, not plastic.
   --illuminate-quiet: rgba(216, 245, 106, 0.14);
 
   /* light as a material (§1). The hero's lime glow; scarce in the app (§ two intensities). */
-  --glow:          rgba(160, 214, 84, 0.32);
+  --glow:          rgba(170, 230, 80, 0.3);
 
   /* status — semantic only. Never decorative. Emerald stays distinct from the lime accent
      so "live" never reads as "action". */
@@ -154,26 +155,26 @@ app so those flat green fills read as graded, not plastic.
    preference (or an OS forcing it) can never fall back to a broken palette. The genuine
    cream-green light theme is a deferred marketing milestone; when it lands, these diverge. */
 :root[data-theme="light"] {
-  --canvas:        #08180E;
-  --surface:       #123528;
-  --elevated:      #1A4535;
-  --sunken:        #050F09;
+  --canvas:        #081D12;
+  --surface:       #0D2A1C;
+  --elevated:      #143724;
+  --sunken:        #05140C;
 
-  --line:          #274A3B;
-  --line-strong:   #3A604E;
+  --line:          #244635;
+  --line-strong:   #345A47;
 
-  --text:          #EEF4D6;
-  --text-muted:    #9DB8A6;
-  --text-faint:    #6D8A79;
+  --text:          #F1F5EC;
+  --text-muted:    #A9C1B3;
+  --text-faint:    #7A9586;
 
-  --accent:        #C8F24F;
-  --accent-hover:  #D6F96C;
-  --accent-quiet:  rgba(200, 242, 79, 0.15);
-  --accent-text:   #14371E;
+  --accent:        #CCF84E;
+  --accent-hover:  #DAFB7A;
+  --accent-quiet:  rgba(204, 248, 78, 0.15);
+  --accent-text:   #081D12;
 
   --illuminate:       #D8F56A;
   --illuminate-quiet: rgba(216, 245, 106, 0.14);
-  --glow:          rgba(160, 214, 84, 0.32);
+  --glow:          rgba(170, 230, 80, 0.3);
 
   --live:          #34D399;
   --live-quiet:    rgba(52, 211, 153, 0.14);
@@ -191,7 +192,7 @@ app so those flat green fills read as graded, not plastic.
   that one hue may *also* appear as **light** (`--glow`) and as **data** (chart fills). Same
   lime, three roles — action, light, data — and still never a second *action* colour.
 - **Text on lime is dark, not white.** Lime is a light colour; `--accent-text` is a deep forest
-  ink (`#14371E`). A white label on a lime button is unreadable — the one reskin gotcha, since
+  ink (`#081D12`). A white label on a lime button is unreadable — the one reskin gotcha, since
   the old cobalt took white. Any on-accent text uses `--accent-text`.
 - **`--illuminate` is not an accent.** The brighter lime is for data visualisation and lighting
   only: a chart's second series, a sparkline's lit endpoint, a highlight inside a glow. It never

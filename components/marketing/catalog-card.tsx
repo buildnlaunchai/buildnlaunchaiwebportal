@@ -18,8 +18,8 @@ const RUNTIME_LABEL: Record<ToolCardData["runtime"], string> = {
 
 /** The neon-lime glowing border + depth shadow while the card floats on hover. */
 const HOVER_GLOW = [
-  "0 0 0 1.5px rgba(203,231,92,0.9)", // bright lime hairline border
-  "0 0 22px -2px rgba(203,231,92,0.55)", // tight glow
+  "0 0 0 1.5px rgb(var(--accent-rgb)/0.9)", // bright lime hairline border
+  "0 0 22px -2px rgb(var(--accent-rgb)/0.55)", // tight glow
   "0 0 64px 4px rgba(160,220,70,0.26)", // wide bloom
   "0 34px 64px -20px rgba(0,0,0,0.8)", // depth
 ].join(", ");
@@ -94,7 +94,7 @@ export function CatalogCard({ tool }: { tool: ToolCardData }) {
             className="object-cover"
           />
         ) : (
-          <div className="flex size-full items-center justify-center bg-[radial-gradient(70%_90%_at_50%_30%,rgba(200,242,79,0.12),transparent_60%)] text-text-faint">
+          <div className="flex size-full items-center justify-center bg-[radial-gradient(70%_90%_at_50%_30%,rgb(var(--accent-rgb)/0.12),transparent_60%)] text-text-faint">
             <ToolIcon name={tool.icon} className="size-10 opacity-60" />
           </div>
         )}
@@ -108,7 +108,7 @@ export function CatalogCard({ tool }: { tool: ToolCardData }) {
         <p className="mt-2 line-clamp-2 text-body text-text-muted">{tool.tagline}</p>
 
         <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
-          <span className="text-mono-chip inline-flex items-center gap-1.5 rounded-pill border border-[color:rgba(200,242,79,0.4)] bg-accent-quiet px-3 py-1.5 uppercase tracking-[0.06em] text-accent">
+          <span className="text-mono-chip inline-flex items-center gap-1.5 rounded-pill border border-[color:rgb(var(--accent-rgb)/0.4)] bg-accent-quiet px-3 py-1.5 uppercase tracking-[0.06em] text-accent">
             <ToolIcon name={tool.icon} className="size-3.5" />
             {category}
           </span>

@@ -52,7 +52,7 @@ export default async function ToolsCatalogPage() {
 
       {/* Membership CTA */}
       <div className="mt-12 flex flex-col items-start gap-5 rounded-[18px] border border-line-strong bg-surface px-6 py-6 sm:flex-row sm:items-center sm:px-8">
-        <span className="flex size-14 shrink-0 items-center justify-center rounded-pill border border-[color:rgba(200,242,79,0.3)] bg-accent-quiet text-accent">
+        <span className="flex size-14 shrink-0 items-center justify-center rounded-pill border border-[color:rgb(var(--accent-rgb)/0.3)] bg-accent-quiet text-accent">
           <Sparkles aria-hidden className="size-6" strokeWidth={1.8} />
         </span>
         <div>
